@@ -1,0 +1,22 @@
+{
+  "name": "main",
+  "displayName": "CSafe",
+  "expo": {
+    "name": "CSafe",
+    "slug": "csafe-test-real-repo",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "splash": {
+      "image": "./assets/splash.png",
+      "backgroundColor": "#012e72",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "bundleIdentifier": "com.anonymous.csafetestrealrepo",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.anonymous.csafetestrealrepo"
+    }
+  }
+}

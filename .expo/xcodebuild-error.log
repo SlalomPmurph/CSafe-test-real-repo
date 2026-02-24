@@ -1,0 +1,7 @@
+** BUILD FAILED **
+
+
+The following build commands failed:
+	CompileC /Users/patrickmurphy/Library/Developer/Xcode/DerivedData/CSafetestrealrepo-bjyyhcnomaqoktgfixmxgvnqonzi/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/ExpoModulesCore.build/Objects-normal/arm64/EXJavaScriptWeakObject.o /Users/patrickmurphy/CSafe-test-real-repo/node_modules/expo-modules-core/ios/JSI/EXJavaScriptWeakObject.mm normal arm64 objective-c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'ExpoModulesCore' from project 'Pods')
+	Building workspace CSafetestrealrepo with scheme CSafetestrealrepo and configuration Debug
+(2 failures)
